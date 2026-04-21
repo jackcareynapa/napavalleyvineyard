@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Napa Valley Wineries</title>
+  <link href="https://api.mapbox.com/mapbox-gl-js/v3.4.0/mapbox-gl.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="app">
+    <aside id="sidebar" class="sidebar">
+      <header class="sidebar-header">
+        <h1 class="logo">Napa Valley</h1>
+        <p class="subtitle">Winery Explorer</p>
+      </header>
+
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+        </svg>
+        <input type="text" id="search" placeholder="Search wineries..." autocomplete="off">
+      </div>
+
+      <div class="filters">
+        <div class="filter-group">
+          <label for="filter-ava">Appellation</label>
+          <select id="filter-ava"><option value="">All AVAs</option></select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-varietal">Varietal</label>
+          <select id="filter-varietal"><option value="">All Varietals</option></select>
+        </div>
+        <div class="filter-row">
+          <label class="checkbox-label">
+            <input type="checkbox" id="filter-green">
+            <span>Napa Green Only</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="results-count"><span id="count">0</span> wineries</div>
+
+      <ul id="winery-list" class="winery-list"></ul>
+    </aside>
+
+    <div id="detail-panel" class="detail-panel hidden">
+      <button id="detail-close" class="detail-close" aria-label="Close">&times;</button>
+      <div id="detail-content"></div>
+    </div>
+
+    <div id="map"></div>
+  </div>
+
+  <script src="https://api.mapbox.com/mapbox-gl-js/v3.4.0/mapbox-gl.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

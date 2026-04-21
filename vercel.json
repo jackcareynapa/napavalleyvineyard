@@ -1,0 +1,5 @@
+{
+  "buildCommand": "node tools/write_config.js",
+  "outputDirectory": "web",
+  "installCommand": ""
+}

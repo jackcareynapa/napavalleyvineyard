@@ -1,0 +1,9 @@
+.tmp/
+.env
+credentials.json
+token.json
+__pycache__/
+*.pyc
+.venv/
+.firecrawl/
+web/js/config.js
